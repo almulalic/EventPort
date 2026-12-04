@@ -45,7 +45,7 @@ export function Footer() {
 				</Col>
 
 				<Col span={24} className="all-rights-reserved">
-					<span>EventPort Copyright © 2023 amulalic - All rights reserved</span>
+					<span>EventPort, MIT licensed</span>
 				</Col>
 			</Row>
 		</Layout.Footer>

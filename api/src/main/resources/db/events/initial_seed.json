@@ -1,6 +1,6 @@
 [
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?music",
+    "bannerImageURL": "",
     "capacity": 500,
     "dateTime": {
       "$date": "2024-01-25T18:00:00.000Z"
@@ -38,7 +38,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?tech",
+    "bannerImageURL": "",
     "capacity": 300,
     "dateTime": {
       "$date": "2024-02-05T09:00:00.000Z"
@@ -69,7 +69,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?food",
+    "bannerImageURL": "",
     "capacity": 400,
     "dateTime": {
       "$date": "2024-03-10T12:00:00.000Z"
@@ -100,7 +100,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?fitness",
+    "bannerImageURL": "",
     "capacity": 200,
     "dateTime": {
       "$date": "2024-04-20T07:30:00.000Z"
@@ -131,7 +131,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?art",
+    "bannerImageURL": "",
     "capacity": 150,
     "dateTime": {
       "$date": "2024-05-15T14:00:00.000Z"
@@ -162,7 +162,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?science",
+    "bannerImageURL": "",
     "capacity": 250,
     "dateTime": {
       "$date": "2024-06-08T10:00:00.000Z"
@@ -193,7 +193,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?film",
+    "bannerImageURL": "",
     "capacity": 350,
     "dateTime": {
       "$date": "2024-07-12T17:30:00.000Z"
@@ -224,7 +224,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?gaming",
+    "bannerImageURL": "",
     "capacity": 300,
     "dateTime": {
       "$date": "2024-08-25T13:00:00.000Z"
@@ -255,7 +255,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?fashion",
+    "bannerImageURL": "",
     "capacity": 200,
     "dateTime": {
       "$date": "2024-09-18T19:00:00.000Z"
@@ -286,7 +286,7 @@
     "createdBy": "65abb3b4d3d66e3164854f3f"
   },
   {
-    "bannerImageURL": "https://source.unsplash.com/800x600/?nature",
+    "bannerImageURL": "",
     "capacity": 150,
     "dateTime": {
       "$date": "2024-10-30T08:30:00.000Z"

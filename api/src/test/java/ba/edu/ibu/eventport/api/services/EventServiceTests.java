@@ -80,7 +80,7 @@ class EventServiceTests {
                      .withLikedBy(List.of())
                      .withCreatedBy(adminId)
                      .withParticipants(List.of())
-                     .withBannerImageURL("https://starkarena.co.rs/data/DM_BEOGRAD_1140x760_Banner_4.jpg")
+                     .withBannerImageURL("https://example.com/banner.jpg")
                      .withTicketTypes(List.of(new TicketType("Normal", "Normal", "EUR", 100, 100)))
                      .build();
 
@@ -169,7 +169,7 @@ class EventServiceTests {
                                         .withCity("Beograd")
                                         .withCapacity(100)
                                         .withBannerImageURL(
-                                          "https://starkarena.co.rs/data/DM_BEOGRAD_1140x760_Banner_4.jpg")
+                                          "https://example.com/banner.jpg")
                                         .withTicketTypes(
                                           List.of(
                                             new TicketType("Normal", "Normal", "EUR", 75, 100
